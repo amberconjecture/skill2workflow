@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill to Claude Workflow"
+  short_description: "Convert skills into Claude dynamic workflows"
+  default_prompt: "Use $skill2workflow to convert this skill into a validated Claude Code dynamic workflow."
